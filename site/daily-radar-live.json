@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 03:58 UTC",
+  "generated_at": "2026-12-01 11:32 UTC",
   "source": "OpenRouter /api/v1/models (live)",
   "quality_source": "启发式（经验性，非权威 benchmark）",
   "tiers": {
@@ -56,13 +56,6 @@
         "ctx": 1000000
       },
       {
-        "id": "inclusionai/ling-3.0-tiny",
-        "name": "inclusionAI: Ling 3.0 Tiny",
-        "q": 78,
-        "avg": 0.03,
-        "ctx": 262144
-      },
-      {
         "id": "mistralai/mistral-nemo",
         "name": "Mistral: Mistral Nemo",
         "q": 70,
@@ -75,6 +68,13 @@
         "q": 58,
         "avg": 0.025,
         "ctx": 524288
+      },
+      {
+        "id": "inclusionai/ling-3.0-flash",
+        "name": "inclusionAI: Ling 3.0 Flash",
+        "q": 68,
+        "avg": 0.042,
+        "ctx": 262144
       }
     ],
     "cheapest": [
@@ -114,11 +114,11 @@
         "ctx": 131072
       },
       {
-        "id": "inclusionai/ling-3.0-tiny",
-        "name": "inclusionAI: Ling 3.0 Tiny",
-        "q": 78,
-        "avg": 0.03,
-        "ctx": 262144
+        "id": "sao10k/l3-lunaris-8b",
+        "name": "Sao10K: Llama 3 8B Lunaris",
+        "q": 70,
+        "avg": 0.045,
+        "ctx": 8192
       }
     ]
   }
