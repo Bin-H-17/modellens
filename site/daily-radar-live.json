@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 08:01 UTC",
+  "generated_at": "2026-12-09 07:30 UTC",
   "source": "OpenRouter /api/v1/models (live)",
   "quality_source": "启发式（经验性，非权威 benchmark）",
   "tiers": {
@@ -93,13 +93,6 @@
         "ctx": 1000000
       },
       {
-        "id": "stealth/tinsel-alpha",
-        "name": "Tinsel Alpha",
-        "q": 70,
-        "avg": 0.0,
-        "ctx": 1048576
-      },
-      {
         "id": "scaledown/summarize",
         "name": "ScaleDown: Summarize",
         "q": 70,
@@ -119,6 +112,13 @@
         "q": 70,
         "avg": 0.0295,
         "ctx": 131072
+      },
+      {
+        "id": "sao10k/l3-lunaris-8b",
+        "name": "Sao10K: Llama 3 8B Lunaris",
+        "q": 70,
+        "avg": 0.045,
+        "ctx": 8192
       }
     ]
   }

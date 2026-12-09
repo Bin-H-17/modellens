@@ -1,6 +1,6 @@
 # 📡 模型筛 · 每日最佳模型配置（实时版）
 
-生成时间：2026-12-08 08:01 UTC ｜ 数据源：OpenRouter（471 模型）｜ 质量分来源：启发式（经验性，非权威 benchmark）
+生成时间：2026-12-09 07:30 UTC ｜ 数据源：OpenRouter（476 模型）｜ 质量分来源：启发式（经验性，非权威 benchmark）
 
 ⚠️ 质量分来源：启发式（经验性，非权威 benchmark）。提供 Artificial Analysis key 后为真实评估。
 
@@ -25,7 +25,7 @@
 |---|---|---|---|---|
 | Pareto Latest | ~unbiased/pareto-latest | 70 | $-1000000.000 | 262,144 |
 | NVIDIA: Switchyard | nvidia/switchyard | 70 | $-1000000.000 | 1,000,000 |
-| Tinsel Alpha | stealth/tinsel-alpha | 70 | FREE | 1,048,576 |
 | ScaleDown: Summarize | scaledown/summarize | 70 | $0.020 | 1,000,000 |
 | ScaleDown: Extract | scaledown/extract | 70 | $0.020 | 1,000,000 |
 | Mistral: Mistral Nemo | mistralai/mistral-nemo | 70 | $0.029 | 131,072 |
+| Sao10K: Llama 3 8B Lunaris | sao10k/l3-lunaris-8b | 70 | $0.045 | 8,192 |
