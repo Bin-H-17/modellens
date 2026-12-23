@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 03:42 UTC",
+  "generated_at": "2026-12-23 03:08 UTC",
   "source": "OpenRouter /api/v1/models (live)",
   "quality_source": "启发式（经验性，非权威 benchmark）",
   "tiers": {
@@ -9,6 +9,13 @@
         "name": "Anthropic: Claude Opus 5.6",
         "q": 95,
         "avg": 12.0,
+        "ctx": 1000000
+      },
+      {
+        "id": "anthropic/claude-opus-5.6:batch",
+        "name": "Anthropic: Claude Opus 5.6 (batch)",
+        "q": 95,
+        "avg": 6.0,
         "ctx": 1000000
       },
       {
@@ -30,13 +37,6 @@
         "name": "Anthropic: Claude Opus 5",
         "q": 95,
         "avg": 15.0,
-        "ctx": 1000000
-      },
-      {
-        "id": "anthropic/claude-opus-5:batch",
-        "name": "Anthropic: Claude Opus 5 (batch)",
-        "q": 95,
-        "avg": 7.5,
         "ctx": 1000000
       }
     ],
@@ -63,18 +63,18 @@
         "ctx": 131072
       },
       {
-        "id": "inclusionai/ling-3.0-flash",
-        "name": "inclusionAI: Ling 3.0 Flash",
-        "q": 68,
-        "avg": 0.042,
-        "ctx": 262144
-      },
-      {
         "id": "google/gemma-3-4b-it",
         "name": "Google: Gemma 3 4B",
         "q": 70,
         "avg": 0.045,
         "ctx": 131072
+      },
+      {
+        "id": "sao10k/l3-lunaris-8b",
+        "name": "Sao10K: Llama 3 8B Lunaris",
+        "q": 70,
+        "avg": 0.045,
+        "ctx": 8192
       }
     ],
     "cheapest": [
