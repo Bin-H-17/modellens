@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 03:08 UTC",
+  "generated_at": "2026-12-24 03:01 UTC",
   "source": "OpenRouter /api/v1/models (live)",
   "quality_source": "启发式（经验性，非权威 benchmark）",
   "tiers": {
@@ -42,6 +42,13 @@
     ],
     "best_value": [
       {
+        "id": "scaledown/toolcall-fast",
+        "name": "ScaleDown: Toolcall Fast",
+        "q": 70,
+        "avg": 0.02,
+        "ctx": 100000
+      },
+      {
         "id": "scaledown/summarize",
         "name": "ScaleDown: Summarize",
         "q": 70,
@@ -60,13 +67,6 @@
         "name": "Mistral: Mistral Nemo",
         "q": 70,
         "avg": 0.0295,
-        "ctx": 131072
-      },
-      {
-        "id": "google/gemma-3-4b-it",
-        "name": "Google: Gemma 3 4B",
-        "q": 70,
-        "avg": 0.045,
         "ctx": 131072
       },
       {
@@ -93,6 +93,13 @@
         "ctx": 1000000
       },
       {
+        "id": "scaledown/toolcall-fast",
+        "name": "ScaleDown: Toolcall Fast",
+        "q": 70,
+        "avg": 0.02,
+        "ctx": 100000
+      },
+      {
         "id": "scaledown/summarize",
         "name": "ScaleDown: Summarize",
         "q": 70,
@@ -111,13 +118,6 @@
         "name": "Mistral: Mistral Nemo",
         "q": 70,
         "avg": 0.0295,
-        "ctx": 131072
-      },
-      {
-        "id": "google/gemma-3-4b-it",
-        "name": "Google: Gemma 3 4B",
-        "q": 70,
-        "avg": 0.045,
         "ctx": 131072
       }
     ]

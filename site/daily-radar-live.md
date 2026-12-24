@@ -1,6 +1,6 @@
 # 📡 模型筛 · 每日最佳模型配置（实时版）
 
-生成时间：2026-12-23 03:08 UTC ｜ 数据源：OpenRouter（488 模型）｜ 质量分来源：启发式（经验性，非权威 benchmark）
+生成时间：2026-12-24 03:01 UTC ｜ 数据源：OpenRouter（489 模型）｜ 质量分来源：启发式（经验性，非权威 benchmark）
 
 ⚠️ 质量分来源：启发式（经验性，非权威 benchmark）。提供 Artificial Analysis key 后为真实评估。
 
@@ -15,17 +15,17 @@
 ### 档位二 · 性价比日常
 | 名称 | ID | 质量分 | 价格(avg/MTok) | 上下文 |
 |---|---|---|---|---|
+| ScaleDown: Toolcall Fast | scaledown/toolcall-fast | 70 | $0.020 | 100,000 |
 | ScaleDown: Summarize | scaledown/summarize | 70 | $0.020 | 1,000,000 |
 | ScaleDown: Extract | scaledown/extract | 70 | $0.020 | 1,000,000 |
 | Mistral: Mistral Nemo | mistralai/mistral-nemo | 70 | $0.029 | 131,072 |
-| Google: Gemma 3 4B | google/gemma-3-4b-it | 70 | $0.045 | 131,072 |
 | Sao10K: Llama 3 8B Lunaris | sao10k/l3-lunaris-8b | 70 | $0.045 | 8,192 |
 ### 档位三 · 最划算小/批量
 | 名称 | ID | 质量分 | 价格(avg/MTok) | 上下文 |
 |---|---|---|---|---|
 | Pareto Latest | ~unbiased/pareto-latest | 70 | $-1000000.000 | 262,144 |
 | NVIDIA: Switchyard | nvidia/switchyard | 70 | $-1000000.000 | 1,000,000 |
+| ScaleDown: Toolcall Fast | scaledown/toolcall-fast | 70 | $0.020 | 100,000 |
 | ScaleDown: Summarize | scaledown/summarize | 70 | $0.020 | 1,000,000 |
 | ScaleDown: Extract | scaledown/extract | 70 | $0.020 | 1,000,000 |
 | Mistral: Mistral Nemo | mistralai/mistral-nemo | 70 | $0.029 | 131,072 |
-| Google: Gemma 3 4B | google/gemma-3-4b-it | 70 | $0.045 | 131,072 |
