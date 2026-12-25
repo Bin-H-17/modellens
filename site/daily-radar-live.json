@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 03:01 UTC",
+  "generated_at": "2026-12-25 02:54 UTC",
   "source": "OpenRouter /api/v1/models (live)",
   "quality_source": "启发式（经验性，非权威 benchmark）",
   "tiers": {
@@ -70,11 +70,11 @@
         "ctx": 131072
       },
       {
-        "id": "sao10k/l3-lunaris-8b",
-        "name": "Sao10K: Llama 3 8B Lunaris",
+        "id": "meta-llama/llama-3.1-8b-instruct",
+        "name": "Meta: Llama 3.1 8B Instruct",
         "q": 70,
-        "avg": 0.045,
-        "ctx": 8192
+        "avg": 0.03,
+        "ctx": 131072
       }
     ],
     "cheapest": [
