@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 03:27 UTC",
+  "generated_at": "2027-01-01 03:34 UTC",
   "source": "OpenRouter /api/v1/models (live)",
   "quality_source": "启发式（经验性，非权威 benchmark）",
   "tiers": {
@@ -70,8 +70,8 @@
         "ctx": 131072
       },
       {
-        "id": "meta-llama/llama-3.1-8b-instruct",
-        "name": "Meta: Llama 3.1 8B Instruct",
+        "id": "mistralai/mistral-nemo:tee",
+        "name": "Mistral: Mistral Nemo (TEE)",
         "q": 70,
         "avg": 0.03,
         "ctx": 131072
